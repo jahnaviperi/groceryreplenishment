@@ -1,0 +1,580 @@
+{
+  "Customer": [
+    {
+      "CustomerID": 1,
+      "FirstName": "John",
+      "LastName": "Doe",
+      "Email": "john.doe@example.com",
+      "PasswordHash": "a1b2c3d4e5f6g7h8"
+    }
+  ],
+  "ProductCategory": [
+    {
+      "CategoryID": 10,
+      "Name": "Dairy & Eggs"
+    },
+    {
+      "CategoryID": 11,
+      "Name": "Bakery"
+    },
+    {
+      "CategoryID": 12,
+      "Name": "Produce"
+    },
+    {
+      "CategoryID": 13,
+      "Name": "Pantry Essentials"
+    },
+    {
+      "CategoryID": 14,
+      "Name": "Beverages"
+    },
+    {
+      "CategoryID": 15,
+      "Name": "Snacks"
+    }
+  ],
+  "Product": [
+    {
+      "ProductID": 101,
+      "Name": "Organic Valley 2% Milk",
+      "Description": "Half gallon organic milk",
+      "CategoryID": 10,
+      "UnitPrice": 5.49,
+      "ImageURL": "https://images.pexels.com/photos/1883378/pexels-photo-1883378.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 102,
+      "Name": "Dave's Killer Bread",
+      "Description": "Whole wheat organic bread",
+      "CategoryID": 11,
+      "UnitPrice": 6.29,
+      "ImageURL": "https://images.pexels.com/photos/7509692/pexels-photo-7509692.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 103,
+      "Name": "Spinach",
+      "Description": "Fresh baby spinach bag",
+      "CategoryID": 12,
+      "UnitPrice": 3.99,
+      "ImageURL": "https://images.pexels.com/photos/1300972/pexels-photo-1300972.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 104,
+      "Name": "Eggs",
+      "Description": "Dozen large free-range eggs",
+      "CategoryID": 10,
+      "UnitPrice": 4.99,
+      "ImageURL": "https://images.pexels.com/photos/4045568/pexels-photo-4045568.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 105,
+      "Name": "Chicken broth",
+      "Description": "32oz organic chicken broth",
+      "CategoryID": 13,
+      "UnitPrice": 2.89,
+      "ImageURL": "https://images.pexels.com/photos/18775561/pexels-photo-18775561.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 106,
+      "Name": "Greek Yogurt",
+      "Description": "Plain 32oz tub",
+      "CategoryID": 10,
+      "UnitPrice": 5.99,
+      "ImageURL": "https://images.pexels.com/photos/5945660/pexels-photo-5945660.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 107,
+      "Name": "Bananas",
+      "Description": "Bunch of ripe bananas",
+      "CategoryID": 12,
+      "UnitPrice": 1.29,
+      "ImageURL": "https://images.pexels.com/photos/61127/pexels-photo-61127.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 108,
+      "Name": "Olive oil",
+      "Description": "Extra virgin 500ml",
+      "CategoryID": 13,
+      "UnitPrice": 8.49,
+      "ImageURL": "https://images.pexels.com/photos/1327838/pexels-photo-1327838.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 109,
+      "Name": "Cheddar cheese",
+      "Description": "Sharp cheddar block 8oz",
+      "CategoryID": 10,
+      "UnitPrice": 4.49,
+      "ImageURL": "https://images.pexels.com/photos/821365/pexels-photo-821365.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 110,
+      "Name": "Sparkling water",
+      "Description": "12-pack lime",
+      "CategoryID": 14,
+      "UnitPrice": 5.99,
+      "ImageURL": "https://images.pexels.com/photos/4045205/pexels-photo-4045205.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 111,
+      "Name": "Granola bars",
+      "Description": "Box of 8 oat bars",
+      "CategoryID": 15,
+      "UnitPrice": 4.29,
+      "ImageURL": "https://images.pexels.com/photos/6529941/pexels-photo-6529941.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 112,
+      "Name": "Tomatoes",
+      "Description": "Vine-ripened 1lb",
+      "CategoryID": 12,
+      "UnitPrice": 2.99,
+      "ImageURL": "https://images.pexels.com/photos/1367243/pexels-photo-1367243.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 113,
+      "Name": "Pasta",
+      "Description": "Penne 1lb dry",
+      "CategoryID": 13,
+      "UnitPrice": 1.79,
+      "ImageURL": "https://images.pexels.com/photos/5971864/pexels-photo-5971864.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 114,
+      "Name": "Butter",
+      "Description": "Salted 1lb",
+      "CategoryID": 10,
+      "UnitPrice": 5.49,
+      "ImageURL": "https://images.pexels.com/photos/7110152/pexels-photo-7110152.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 115,
+      "Name": "Apples",
+      "Description": "Honeycrisp 2lb bag",
+      "CategoryID": 12,
+      "UnitPrice": 5.99,
+      "ImageURL": "https://images.pexels.com/photos/102104/pexels-photo-102104.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 116,
+      "Name": "Almond milk",
+      "Description": "Unsweetened half gallon",
+      "CategoryID": 10,
+      "UnitPrice": 3.99,
+      "ImageURL": "https://images.pexels.com/photos/3756512/pexels-photo-3756512.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 117,
+      "Name": "Hummus",
+      "Description": "Classic 10oz",
+      "CategoryID": 15,
+      "UnitPrice": 3.49,
+      "ImageURL": "https://images.pexels.com/photos/6252677/pexels-photo-6252677.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 118,
+      "Name": "Rice",
+      "Description": "Jasmine 2lb bag",
+      "CategoryID": 13,
+      "UnitPrice": 4.99,
+      "ImageURL": "https://images.pexels.com/photos/587969/pexels-photo-587969.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 119,
+      "Name": "Orange juice",
+      "Description": "Cold-pressed 52oz",
+      "CategoryID": 14,
+      "UnitPrice": 4.49,
+      "ImageURL": "https://images.pexels.com/photos/8679343/pexels-photo-8679343.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    },
+    {
+      "ProductID": 120,
+      "Name": "Dark chocolate",
+      "Description": "70% cacao bar",
+      "CategoryID": 15,
+      "UnitPrice": 3.29,
+      "ImageURL": "https://images.pexels.com/photos/4110101/pexels-photo-4110101.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+    }
+  ],
+  "PantryItem": [
+    {
+      "PantryItemID": 501,
+      "CustomerID": 1,
+      "ProductID": 101,
+      "Quantity": 1,
+      "PurchaseDate": "2026-04-01",
+      "ExpirationDate": "2026-04-12",
+      "LowStockThreshold": 2
+    },
+    {
+      "PantryItemID": 502,
+      "CustomerID": 1,
+      "ProductID": 104,
+      "Quantity": 4,
+      "PurchaseDate": "2026-03-28",
+      "ExpirationDate": "2026-04-28",
+      "LowStockThreshold": 6
+    },
+    {
+      "PantryItemID": 503,
+      "CustomerID": 1,
+      "ProductID": 105,
+      "Quantity": 1,
+      "PurchaseDate": "2026-03-20",
+      "ExpirationDate": "2026-05-01",
+      "LowStockThreshold": 2
+    },
+    {
+      "PantryItemID": 504,
+      "CustomerID": 1,
+      "ProductID": 102,
+      "Quantity": 1,
+      "PurchaseDate": "2026-04-05",
+      "ExpirationDate": "2026-04-18",
+      "LowStockThreshold": 1
+    },
+    {
+      "PantryItemID": 505,
+      "CustomerID": 1,
+      "ProductID": 103,
+      "Quantity": 2,
+      "PurchaseDate": "2026-04-07",
+      "ExpirationDate": "2026-04-11",
+      "LowStockThreshold": 1
+    },
+    {
+      "PantryItemID": 506,
+      "CustomerID": 1,
+      "ProductID": 113,
+      "Quantity": 3,
+      "PurchaseDate": "2026-03-01",
+      "ExpirationDate": "2027-01-01",
+      "LowStockThreshold": 2
+    },
+    {
+      "PantryItemID": 507,
+      "CustomerID": 1,
+      "ProductID": 108,
+      "Quantity": 1,
+      "PurchaseDate": "2026-02-10",
+      "ExpirationDate": "2027-06-01",
+      "LowStockThreshold": 1
+    },
+    {
+      "PantryItemID": 508,
+      "CustomerID": 1,
+      "ProductID": 106,
+      "Quantity": 1,
+      "PurchaseDate": "2026-04-08",
+      "ExpirationDate": "2026-04-20",
+      "LowStockThreshold": 1
+    },
+    {
+      "PantryItemID": 509,
+      "CustomerID": 1,
+      "ProductID": 117,
+      "Quantity": 1,
+      "PurchaseDate": "2026-04-06",
+      "ExpirationDate": "2026-04-25",
+      "LowStockThreshold": 1
+    },
+    {
+      "PantryItemID": 510,
+      "CustomerID": 1,
+      "ProductID": 119,
+      "Quantity": 1,
+      "PurchaseDate": "2026-04-02",
+      "ExpirationDate": "2026-04-14",
+      "LowStockThreshold": 1
+    }
+  ],
+  "Recommendation": [
+    {
+      "RecommendationID": 801,
+      "CustomerID": 1,
+      "ProductID": 107,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.96,
+      "Status": "Active",
+      "Reason": "Running low – repurchase suggested"
+    },
+    {
+      "RecommendationID": 802,
+      "CustomerID": 1,
+      "ProductID": 109,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.94,
+      "Status": "Active",
+      "Reason": "Frequently bought together with your staples"
+    },
+    {
+      "RecommendationID": 803,
+      "CustomerID": 1,
+      "ProductID": 112,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.91,
+      "Status": "Active",
+      "Reason": "Expiring soon - replacement for salad recipes"
+    },
+    {
+      "RecommendationID": 804,
+      "CustomerID": 1,
+      "ProductID": 110,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.9,
+      "Status": "Active",
+      "Reason": "Frequently bought together"
+    },
+    {
+      "RecommendationID": 805,
+      "CustomerID": 1,
+      "ProductID": 111,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.88,
+      "Status": "Active",
+      "Reason": "Pairs well with your breakfast items"
+    },
+    {
+      "RecommendationID": 806,
+      "CustomerID": 1,
+      "ProductID": 114,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.87,
+      "Status": "Active",
+      "Reason": "Popular with shoppers like you"
+    },
+    {
+      "RecommendationID": 807,
+      "CustomerID": 1,
+      "ProductID": 115,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.86,
+      "Status": "Active",
+      "Reason": "Restock dairy basics"
+    },
+    {
+      "RecommendationID": 808,
+      "CustomerID": 1,
+      "ProductID": 116,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.85,
+      "Status": "Active",
+      "Reason": "Recipe match: weeknight stir-fry"
+    },
+    {
+      "RecommendationID": 809,
+      "CustomerID": 1,
+      "ProductID": 118,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.84,
+      "Status": "Active",
+      "Reason": "Recipe match: smoothies & baking"
+    },
+    {
+      "RecommendationID": 810,
+      "CustomerID": 1,
+      "ProductID": 120,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.82,
+      "Status": "Active",
+      "Reason": "Pantry staple you may be running low on"
+    },
+    {
+      "RecommendationID": 811,
+      "CustomerID": 1,
+      "ProductID": 101,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.81,
+      "Status": "Active",
+      "Reason": "Repurchase – running low on milk"
+    },
+    {
+      "RecommendationID": 812,
+      "CustomerID": 1,
+      "ProductID": 104,
+      "GeneratedDate": "2026-04-08",
+      "Score": 0.79,
+      "Status": "Active",
+      "Reason": "Frequently bought together"
+    }
+  ],
+  "Reminder": [
+    {
+      "ReminderID": 901,
+      "CustomerID": 1,
+      "PantryItemID": 501,
+      "ReminderType": "Expiration",
+      "TriggerDate": "2026-04-09",
+      "Status": "Dismissed",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 902,
+      "CustomerID": 1,
+      "PantryItemID": 502,
+      "ReminderType": "Low Stock",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 903,
+      "CustomerID": 1,
+      "PantryItemID": 505,
+      "ReminderType": "Expiration",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 904,
+      "CustomerID": 1,
+      "PantryItemID": 503,
+      "ReminderType": "Low Stock",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 905,
+      "CustomerID": 1,
+      "PantryItemID": 510,
+      "ReminderType": "Expiration",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 906,
+      "CustomerID": 1,
+      "PantryItemID": 504,
+      "ReminderType": "Low Stock",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 907,
+      "CustomerID": 1,
+      "PantryItemID": 508,
+      "ReminderType": "Expiration",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 908,
+      "CustomerID": 1,
+      "PantryItemID": 509,
+      "ReminderType": "Low Stock",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 909,
+      "CustomerID": 1,
+      "PantryItemID": 506,
+      "ReminderType": "Low Stock",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    },
+    {
+      "ReminderID": 910,
+      "CustomerID": 1,
+      "PantryItemID": 507,
+      "ReminderType": "Low Stock",
+      "TriggerDate": "2026-04-09",
+      "Status": "Active",
+      "CreatedDate": "2026-04-09"
+    }
+  ],
+  "PurchaseHistory": [
+    {
+      "PurchaseID": 601,
+      "CustomerID": 1,
+      "ProductID": 101,
+      "PurchaseDate": "2026-03-05",
+      "Quantity": 1,
+      "PriceAtPurchase": 5.49
+    },
+    {
+      "PurchaseID": 602,
+      "CustomerID": 1,
+      "ProductID": 104,
+      "PurchaseDate": "2026-03-01",
+      "Quantity": 2,
+      "PriceAtPurchase": 4.99
+    },
+    {
+      "PurchaseID": 603,
+      "CustomerID": 1,
+      "ProductID": 105,
+      "PurchaseDate": "2025-10-15",
+      "Quantity": 4,
+      "PriceAtPurchase": 2.5
+    }
+  ],
+  "RecommendationRule": [
+    {
+      "RuleID": 1,
+      "Description": "Suggest repurchase when stock is low",
+      "RuleType": "Inventory-Based",
+      "Parameters": "{\"threshold_multiplier\": 1.0}",
+      "CreatedBy": 901,
+      "CreatedDate": "2025-11-01",
+      "IsActive": true
+    },
+    {
+      "RuleID": 2,
+      "Description": "Recommend healthy alternatives",
+      "RuleType": "Cross-Sell",
+      "Parameters": "{\"target_category_id\": 12}",
+      "CreatedBy": 901,
+      "CreatedDate": "2026-01-15",
+      "IsActive": true
+    },
+    {
+      "RuleID": 3,
+      "Description": "Holiday baking essentials push",
+      "RuleType": "Seasonal",
+      "Parameters": "{\"month\": 12, \"category\": \"Bakery\"}",
+      "CreatedBy": 902,
+      "CreatedDate": "2025-11-20",
+      "IsActive": false
+    }
+  ],
+  "SystemLog": [
+    {
+      "LogID": 1001,
+      "Timestamp": "2026-03-14 08:30:15",
+      "LogLevel": "INFO",
+      "Source": "AuthService",
+      "Message": "Successful user login",
+      "UserID": 1,
+      "RelatedEntityType": "Customer",
+      "RelatedEntityID": 1
+    },
+    {
+      "LogID": 1002,
+      "Timestamp": "2026-03-14 09:00:00",
+      "LogLevel": "INFO",
+      "Source": "ReminderEngine",
+      "Message": "Expiration reminder generated for Milk",
+      "UserID": 1,
+      "RelatedEntityType": "Reminder",
+      "RelatedEntityID": 901
+    },
+    {
+      "LogID": 1003,
+      "Timestamp": "2026-03-14 09:15:22",
+      "LogLevel": "WARN",
+      "Source": "IntegrationService",
+      "Message": "Delayed response from Great Foods catalog API",
+      "UserID": null,
+      "RelatedEntityType": "Product",
+      "RelatedEntityID": null
+    }
+  ]
+}

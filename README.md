@@ -32,10 +32,61 @@ Target outcomes include a 5–10% increase in repeat purchase frequency and a 10
 
 **Out of scope:** AI/ML, new hardware, in-store inventory or supply-chain systems, internationalization (English/U.S. only), and voice assistant or smart-home integrations.
 
+## Working Prototype
+
+The repo includes a full-stack prototype of the system.
+
+- **Backend (`backend/`):** Node.js and Express API with JSON file storage. It has inventory, alert, recommendation, and integration components, REST routes, and scheduled-job scripts.
+- **Frontend (`frontend/`):** React and Vite app with a Dashboard, Recommendations page, Reminders Center, Pantry, and Checkout.
+
+### Run locally
+
+Requires [Node.js](https://nodejs.org/) 18 or later.
+
+```bash
+# Terminal 1 - API on http://localhost:3001
+cd backend
+npm install
+npm start
+
+# Terminal 2 - UI on http://localhost:5173
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend proxies `/api` requests to the backend, so start the backend first.
+
+Tests:
+
+```bash
+cd backend && npm test      # backend tests
+cd frontend && npm test     # frontend tests (Vitest)
+```
+
+Scheduled jobs (run manually or from a cron or scheduler):
+
+```bash
+cd backend
+npm run alerts              # generate replenishment/expiration alerts
+npm run recommendations     # refresh recommendations
+```
+
+### Features
+
+- **Dashboard:** stock health summary, top suggestions, and active alerts, with add-to-cart
+- **Recommendations:** filter by category (all, frequently bought, expiring soon), with quantity selection and add-to-cart
+- **Reminders Center:** low-stock and expiration reminders that can be snoozed, dismissed, or added to the cart
+- **Pantry and Checkout:** manage pantry items and check out the cart
+
+See `backend/README.md` and `frontend/README.md` for API and UI details.
+
 ## Repository Contents
 
 ```
 .
+├── backend/                 # Express API, data/data.json, components, routes, jobs, tests
+├── frontend/                # React + Vite app (pages, components, cart context, API client)
 ├── docs/
 │   ├── CS 700 ... Scope Document - Jahnavi Peri.docx   # Project charter, scope, requirements, risks, costs
 │   ├── User Stories.docx
@@ -53,4 +104,4 @@ Target outcomes include a 5–10% increase in repeat purchase frequency and a 10
 
 ## Status
 
-This is a documentation and design project. The repository contains the planning, design, and presentation artifacts, and it contains no application source code.
+Planning, design, and presentation artifacts are complete, and a working prototype is included. The prototype uses JSON file storage and sample data in place of a production database and a real Great Foods integration.
